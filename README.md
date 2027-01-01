@@ -6,6 +6,8 @@
 # Section: B
 
 ## Work Included
+- **Lab 02**
+- **Lab 03**
 - **Lab 04:** Uninformed Search (BFS & DFS)
 - **Lab 05:** Dijkstra's Algorithm and A* Search
 - **Lab 06:** Naive Bayes Classifier
